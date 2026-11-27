@@ -1,8 +1,8 @@
 export const site = {
   name: 'Odyssey Engineering Group, LLC',
   shortName: 'Odyssey Engineering Group',
-  phone: '(281) 306-0240',
-  phoneHref: 'tel:+12813060240',
+  phone: '(281) 460-7805',
+  phoneHref: 'tel:+12814607805',
   email: 'justin@odysseyengineeringgrp.com',
   careersEmail: 'justin@odysseyengineeringgrp.com',
   address: '2500 Tanglewilde St., Suite 300, Houston, TX 77063',

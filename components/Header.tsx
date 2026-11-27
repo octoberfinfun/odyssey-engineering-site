@@ -25,7 +25,7 @@ export default function Header() {
         <div className="shell topbar-inner">
           <div className="topbar-contact">
             <span>Call Us Today!</span>
-            <a href={site.phoneHref}>281-306-0240</a>
+            <a href={site.phoneHref}>{site.phone}</a>
             <span className="sep">|</span>
             <a href={`mailto:${site.email}`}>{site.email}</a>
           </div>
